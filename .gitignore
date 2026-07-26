@@ -1,0 +1,31 @@
+node_modules/
+dist/
+.env
+.env.local
+storage/
+*.db
+*.db-shm
+*.db-wal
+npm-debug.log*
+*.log
+*.traineddata
+vite.config.ts.timestamp-*
+
+# AI agent instruction files
+angel.md
+check.md
+
+# Generated/temp media
+*.mp4
+*.mp3
+
+# Internal planning docs
+*_IMPLEMENTATION_PLAN.txt
+*_TZ.txt
+
+# Test coverage
+coverage/
+
+# Temp files
+temp/
+tmp/
